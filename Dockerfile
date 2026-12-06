@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/alpine:3.23@sha256:a95a9a4236d9d8ea9250ac367ab8d83b161493788c5e05394c74ac5c95320875
+FROM ghcr.io/dockhippie/alpine:3.23@sha256:f9919ca942f41b49d87bfeb65fe649cf674f36008af40718e5ba039e1ceed4c7
 ENTRYPOINT [""]
 
 # renovate: datasource=github-releases depName=estesp/manifest-tool
